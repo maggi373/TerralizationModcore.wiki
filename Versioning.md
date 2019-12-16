@@ -7,6 +7,9 @@ The new standard will be heavely based on Sematic versioning MAJOR.MINOR.PATCH. 
 The standard will look like x.y.z[letter], for an eksample 2.1.0c
 
 First number x will be a world/level breaking update were there are little to no backwards compability
+
 Second number y will be mods or features that got removed limiting the backwardscompalty so you cant join old servers but world transfer should be fine
+
 Third number z will be features or mods that got added and support limited or full backwardscompality
+
 The letter in the versioning will mostly contain config changes, so here it will be both back and forward compality  at place
