@@ -19,12 +19,6 @@ V. 2.1.1a
 * Gravitation Suite
 * TubeStuff
 
-### Mods to install
-* Mouse tweaks
-* Realistis torches
-* Dynamic trees
-* Ender io addons
-
 ### Our In-House Modpack Files
 * Titanstorms
 * Terralization Modcore
